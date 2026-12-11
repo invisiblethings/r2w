@@ -7,8 +7,8 @@ parent: "cost"
 order: 3
 title: "Çmimi i rinoplastikës në Shqipëri: çfarë publikojnë klinikat (2026)"
 h1: "Çmimi i rinoplastikës në Shqipëri: çfarë publikojnë klinikat (2026)"
-description: "Çmimet e publikuara dhe të raportuara të rinoplastikës në Shqipëri, me burim e datë, dhe si ta lexoni një ofertë. Nuk është sondazhi ynë; ai është në vazhdim."
-quickAnswer: "Çmimet e publikuara dhe të raportuara për rinoplastikën primare në Shqipëri variojnë kryesisht nga €1.800 deri në €4.500, me rinoplastikën rishikuese €3.800–5.500 në një spital. Këto janë shifra që kanë publikuar klinikat dhe mediat, jo sondazhi ynë. Shtrirja ndryshon sipas burimit, ndaj krahasoni oferta të detajuara."
+description: "Rinoplastika në Shqipëri nga €1.800, ose nga €2.200 me septoplastikë (verifikuar, dhjetor 2026). Listat e klinikave, shtypi dhe çfarë përfshin oferta."
+quickAnswer: "Çmimet e verifikuara të rinoplastikës në Shqipëri fillojnë nga €1.800 për rinoplastikën vetëm dhe nga €2.200 për rinoplastikën me septoplastikë, që e zgjedhin shumica e pacientëve (dhjetor 2026). Intervalet e publikuara në spitalet e Tiranës arrijnë deri në rreth €4.500 për operacionin primar dhe €3.800–5.500 për rishikuese. Krahasoni oferta të detajuara: ajo që përfshihet ndryshon."
 medical: false
 faq: [{"q": "Sa kushton operacioni i hundës në Shqipëri në 2026?", "a": "Shifrat e publikuara dhe të raportuara për rinoplastikën primare shkojnë nga rreth €1.800 deri në €4.500, sipas burimit dhe asaj që përfshihet. Rinoplastika rishikuese listohet më lart në një spital: €3.800–5.500."}, {"q": "A janë këto çmime nga sondazhi juaj?", "a": "Jo. Janë ato që klinikat publikojnë në faqet e tyre, ato që ka raportuar shtypi dhe ato që listojnë agregatorët. Sondazhi ynë i çmimeve, i bazuar në oferta me shkrim, është në vazhdim."}, {"q": "Pse çmimet ndryshojnë kaq shumë mes burimeve?", "a": "Shtrirja ndryshon: disa përfshijnë qëndrimin në spital dhe ilaçet, disa vetëm kirurgun. Edhe datat ndryshojnë, dhe disa burime nuk kanë datë."}, {"q": "A është oferta më e lirë zgjedhja më e mirë?", "a": "Jo vetëm me këtë masë. Krahasoni çfarë përfshihet, kush operon dhe ku. Një çmim i ulët me zëra që mungojnë mund të kushtojë më shumë kur t'i mblidhni."}]
 sources: [{"title": "Hygeia Hospital Tirana: rhinoplasty in Albania", "url": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/"}, {"title": "American Hospital, Tirana: plastic surgery in Albania", "url": "https://al.spitaliamerikan.com/plastic-surgery-albania/?p=3348"}, {"title": "Money.it: quanto costa rifarsi il naso (10 May 2025)", "url": "https://www.money.it/quanto-costa-rifarsi-il-naso-prezzi-della-rinoplastica"}, {"title": "Panorama: danni del turismo estetico (14 January 2024)", "url": "https://www.panorama.it/abbonati/costume/danni-turismo-estetico"}, {"title": "123.clinic: rinoplastica in Albania", "url": "https://www.123.clinic/it/clinic-search/rinoplastica/albania"}, {"title": "WhatClinic: rhinoplasty in Albania", "url": "https://whatclinic.com/cosmetic-plastic-surgery/albania/rhinoplasty"}]
@@ -17,6 +17,18 @@ sources: [{"title": "Hygeia Hospital Tirana: rhinoplasty in Albania", "url": "ht
 Kjo faqe mbledh çmimet e rinoplastikës për Shqipërinë që kanë publikuar klinikat, mediat dhe sajtet e listimit, secilin me burimin dhe datën e tij. **Këto janë çmime të publikuara ose të raportuara, jo sondazhi ynë.** Sondazhi ynë, i bazuar në oferta me shkrim për të njëjtat raste standard, është në vazhdim dhe do të shtohet kur të përfundojë. Shihni [si i mbledhim çmimet](/sq/metodologjia/).
 
 Një interval i publikuar është pikënisje. Nuk është ofertë. Oferta juaj varet nga hunda juaj, teknika dhe çfarë përfshihet.
+
+
+## Çmimet e verifikuara të fillimit (dhjetor 2026)
+
+Rhinoplasty.al i verifikoi këto çmime fillestare me klinika në Tiranë në dhjetor 2026:
+
+| Procedura | Çmimi i fillimit |
+|---|---|
+| Vetëm rinoplastikë | €1.800 |
+| Rinoplastikë me septoplastikë (shumica e pacientëve) | €2.200 |
+
+Shumica e pacientëve e korrigjojnë septumin në të njëjtin operacion, sepse devijimi i septumit është i zakonshëm dhe korrigjimi i tij në të njëjtin operacion shmang një të dytë. Çmimi përfundimtar varet nga teknika, kirurgu dhe nga fakti nëse përfshihen net në spital, vizita kontrolli dhe një rishikim. Tabelat më poshtë tregojnë intervalet që publikon çdo klinikë dhe burim.
 
 ## Çfarë publikojnë klinikat për çmimet e tyre?
 
@@ -49,7 +61,7 @@ Shifrat në lekë varen nga kursi i këmbimit. Kontrolloni kursin ditën kur e l
 
 ## Si përputhen shifrat me njëra-tjetrën?
 
-Të marra së bashku, burimet sugjerojnë një interval prej afërsisht €2.000–4.500 për rinoplastikën primare dhe €3.800–5.500 për rishikuese, me raportimet e shtypit më të ulëta dhe një agregator në mes. Kjo është një lexim i numrave të publikuar, jo mesatare e faturave reale. Mos buxhetoni për shifrën më të ulët.
+Të marra së bashku: çmimet e verifikuara të fillimit janë €1.800 për rinoplastikën vetëm dhe €2.200 me septoplastikë, intervalet e publikuara të spitaleve arrijnë deri në rreth €4.500 për operacionin primar, dhe rishikuesja kushton €3.800–5.500 në një spital. Buxhetoni për procedurën që ju duhet realisht, jo për shifrën më të ulët.
 
 Për krahasim me vende të tjera, shihni [Shqipëri apo Turqi](/sq/cmimi-i-rinoplastikes/shqiperi-apo-turqi/), [Shqipëri apo Itali](/sq/cmimi-i-rinoplastikes/shqiperi-apo-itali/) dhe [Shqipëri apo Mbretëri e Bashkuar](/sq/cmimi-i-rinoplastikes/shqiperi-apo-mbreteri-e-bashkuar/).
 

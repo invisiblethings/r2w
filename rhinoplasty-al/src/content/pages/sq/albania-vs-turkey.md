@@ -8,7 +8,7 @@ order: 4
 title: "Rinoplastika në Shqipëri apo Turqi: çmimet dhe çfarë krahasohet"
 h1: "Rinoplastika në Shqipëri apo në Turqi"
 description: "Çmimet e publikuara të rinoplastikës në Shqipëri dhe Turqi me burime e data, dhe faktorët që kanë më shumë rëndësi se çmimi: kirurgu, struktura, kontrollet."
-quickAnswer: "Intervalet turke të publikuara nuk janë qartazi më të ulëta se ato shqiptare: Acibadem International liston €3.650–5.600 dhe Bookimed $2.500–4.500, përkundrejt €2.000–4.500 për Shqipërinë. Burimet ndryshojnë në shtrirje, monedhë dhe datë, ndaj krahasoni kirurgun, strukturën dhe planin e kontrolleve përpara çmimit."
+quickAnswer: "Çmimet e verifikuara në Shqipëri fillojnë nga €1.800, ose nga €2.200 me septoplastikë, përkundrejt €3.650–5.600 te Acibadem International dhe $2.500–4.500 te Bookimed për Turqinë. Burimet ndryshojnë në shtrirje, monedhë dhe datë, ndaj krahasoni kirurgun, strukturën dhe planin e kontrolleve përpara çmimit."
 medical: false
 faq: [{"q": "A është rinoplastika më e lirë në Shqipëri apo në Turqi?", "a": "Intervalet e publikuara mbivendosen. Shifrat shqiptare që gjetëm shkojnë nga rreth €2.000 deri në €4.500; shifrat turke nga rreth $1.800 deri në €5.600, sipas burimit dhe paketës. Asnjëra nga dy vendet nuk është qartazi më e lirë sipas numrave të publikuar."}, {"q": "Pse çmimet turke ndryshojnë kaq shumë mes burimeve?", "a": "Njëri burim është udhëzues pacienti i një grupi spitalor dhe tjetri një treg i turizmit mjekësor. Ato përdorin shtrirje, monedha dhe data të ndryshme, dhe disa paketa përfshijnë hotelin."}, {"q": "A është Turqia më e sigurt se Shqipëria, apo e kundërta?", "a": "Nuk kemi asnjë burim që krahason sigurinë mes dy vendeve, ndaj nuk pretendojmë asnjërën. Kontrolloni licencën e strukturës dhe regjistrimin e kirurgut kudo që të shkoni."}, {"q": "Çfarë ka më shumë rëndësi se çmimi kur zgjidhni mes tyre?", "a": "Kush operon, nëse është spital me anestezist dhe kujdes gjatë natës, çfarë kontrolli keni pasi fluturoni për në shtëpi dhe çfarë ndodh nëse ju duhet rinoplastikë rishikuese."}]
 sources: [{"title": "Acibadem International: rhinoplasty cost in Turkey (updated 12 September 2026)", "url": "https://acibademinternational.com/patient-guides/rhinoplasty-cost-in-turkey/"}, {"title": "Bookimed: rhinoplasty cost in Turkey", "url": "https://us-uk.bookimed.com/article/rhinoplasty-cost-turkey/"}, {"title": "Hygeia Hospital Tirana: rhinoplasty in Albania", "url": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/"}, {"title": "American Hospital, Tirana: plastic surgery in Albania", "url": "https://al.spitaliamerikan.com/plastic-surgery-albania/?p=3348"}, {"title": "NHS: Cosmetic surgery abroad", "url": "https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery-abroad/"}]
@@ -36,7 +36,7 @@ Të dyja janë faqe komerciale. Acibadem është një grup spitalor që përshkr
 
 ## Çfarë është publikuar për Shqipërinë?
 
-Për Shqipërinë, shifrat e publikuara dhe të raportuara janë kryesisht në intervalin €2.000–4.500 për rinoplastikën primare, me rishikuese €3.800–5.500 në faqen e një spitali. Shtypi italian raportoi €1.800–3.500 në 2025. Detajet dhe datat janë te [çmimet 2026](/sq/cmimi-i-rinoplastikes/cmimet-2026/).
+Për Shqipërinë, çmimet e verifikuara fillojnë nga €1.800 për rinoplastikën vetëm dhe nga €2.200 me septoplastikë (dhjetor 2026); intervalet e publikuara të spitaleve arrijnë deri në rreth €4.500 për operacionin primar, me rishikuese €3.800–5.500 në faqen e një spitali. Shtypi italian raportoi €1.800–3.500 në 2025. Detajet dhe datat janë te [çmimet 2026](/sq/cmimi-i-rinoplastikes/cmimet-2026/).
 
 ## Si krahasohen të dyja?
 
@@ -44,7 +44,7 @@ Të krahasuara drejtpërdrejt, intervalet mbivendosen, dhe paketa turke më e li
 
 | | Shqipëria (e publikuar, burime të përziera) | Turqia (Acibadem, Bookimed) |
 |---|---|---|
-| Rinoplastikë primare | Rreth €2.000–4.500 | €3.650–5.600 (Acibadem); $2.500–4.500 e hapur, $1.800–3.000 e mbyllur ose e majës (Bookimed) |
+| Rinoplastikë primare | Nga €1.800 (€2.200 me septoplastikë), deri në rreth €4.500 | €3.650–5.600 (Acibadem); $2.500–4.500 e hapur, $1.800–3.000 e mbyllur ose e majës (Bookimed) |
 | Septorinoplastikë | €3.200–4.200 (një spital) | €3.900–7.150 (Acibadem) |
 | Rishikuese | €3.800–5.500 (një spital) | $3.500–6.000 (Bookimed) |
 

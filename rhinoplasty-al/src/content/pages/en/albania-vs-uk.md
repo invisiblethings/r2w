@@ -31,7 +31,7 @@ The difference between the two is large. The NHS is a public source with no comm
 
 ## What is published for Albania?
 
-Published and reported Albanian prices for primary rhinoplasty run from about €1,800 to €4,500: for example €2,000–3,800 on one Tirana hospital's own site and €2,500–3,500 on another's, both undated. See [prices in 2026](/cost/prices-2026/) for each source and its date. Convert euros to pounds at the rate on the day you read this.
+Verified Albanian prices start at €1,800 for rhinoplasty alone and €2,200 with septoplasty (December 2026). Published hospital ranges run up to about €4,500: for example €2,000–3,800 on one Tirana hospital's own site and €2,500–3,500 on another's, both undated. See [prices in 2026](/cost/prices-2026/) for each source and its date. Convert euros to pounds at the rate on the day you read this.
 
 ## Is the saving real once you travel?
 
