@@ -20,12 +20,13 @@ export function clinicFaq(
   const surgeons = opts.surgeonNames.join(', ');
   const techniques = opts.techniqueNames.join(', ');
   const audited = d.audit === 'audited';
+  const verified = d.priceList.some((r) => r.verifiedOn);
 
   const T = {
     en: {
       costQ: `How much does rhinoplasty cost at ${name}?`,
       costA: min !== undefined
-        ? `${name} publishes these rhinoplasty prices: ${range}, depending on the procedure. Check what the quote includes: hotel nights, flights and follow-up at home are usually extra.`
+        ? `${verified ? `${name} rhinoplasty prices, verified by Rhinoplasty.al` : `${name} publishes these rhinoplasty prices`}: ${range}, depending on the procedure. Check what the quote includes: hotel nights, flights and follow-up at home are usually extra.`
         : `${name} does not publish rhinoplasty prices in the sources we reviewed. Ask for a written, itemised quote that names the surgeon and what is included.`,
       whoQ: `Who performs rhinoplasty at ${name}?`,
       whoA: surgeons
@@ -47,7 +48,7 @@ export function clinicFaq(
     it: {
       costQ: `Quanto costa la rinoplastica da ${name}?`,
       costA: min !== undefined
-        ? `${name} pubblica questi prezzi per la rinoplastica: ${range}, a seconda dell’intervento. Verifica cosa include il preventivo: hotel, voli e controlli in Italia di solito sono a parte.`
+        ? `${verified ? `Prezzi della rinoplastica da ${name}, verificati da Rhinoplasty.al` : `${name} pubblica questi prezzi per la rinoplastica`}: ${range}, a seconda dell’intervento. Verifica cosa include il preventivo: hotel, voli e controlli in Italia di solito sono a parte.`
         : `${name} non pubblica prezzi per la rinoplastica nelle fonti che abbiamo consultato. Chiedi un preventivo scritto e dettagliato con il nome del chirurgo e cosa è incluso.`,
       whoQ: `Chi esegue la rinoplastica da ${name}?`,
       whoA: surgeons
@@ -69,7 +70,7 @@ export function clinicFaq(
     sq: {
       costQ: `Sa kushton rinoplastika te ${name}?`,
       costA: min !== undefined
-        ? `${name} publikon këto çmime për rinoplastikën: ${range}, sipas procedurës. Kontrolloni çfarë përfshin oferta: hoteli, udhëtimi dhe kontrollet pas kthimit zakonisht paguhen veç.`
+        ? `${verified ? `Çmimet e rinoplastikës te ${name}, të verifikuara nga Rhinoplasty.al` : `${name} publikon këto çmime për rinoplastikën`}: ${range}, sipas procedurës. Kontrolloni çfarë përfshin oferta: hoteli, udhëtimi dhe kontrollet pas kthimit zakonisht paguhen veç.`
         : `${name} nuk publikon çmime për rinoplastikën në burimet që shqyrtuam. Kërkoni ofertë me shkrim dhe të detajuar me emrin e kirurgut dhe çfarë përfshihet.`,
       whoQ: `Kush e kryen rinoplastikën te ${name}?`,
       whoA: surgeons

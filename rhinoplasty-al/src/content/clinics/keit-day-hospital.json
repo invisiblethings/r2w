@@ -149,7 +149,8 @@
       },
       "min": 2200,
       "addOn": false,
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     }
   ],
   "packages": {

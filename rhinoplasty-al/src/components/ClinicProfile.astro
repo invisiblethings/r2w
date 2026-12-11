@@ -100,7 +100,14 @@ const auditItems: { key: UiKey; done: boolean }[] = [
                     <tr>
                       <th scope="row">{g ? <a href={pathOf(g.data.slug)}>{label}</a> : label}</th>
                       <td class="num">{r.addOn && '+'}{formatEURRange(r.min, r.max, locale)}{r.addOn && <span class="muted small"> ({t(locale, 'clinic.addOn')})</span>}</td>
-                      <td class="small">{r.source ? <a href={r.source} rel="noopener nofollow">{t(locale, 'clinic.status.published')}</a> : t(locale, 'clinic.status.verified')}, <DateTime locale={locale} value={r.collectedOn} /></td>
+                      <td class="small">
+                        {r.verifiedOn || !r.source ? (
+                          <><span class="verified-tag"><Icon name="check" size={14} />{t(locale, 'clinic.status.verified')}</span> <DateTime locale={locale} value={r.verifiedOn ?? r.collectedOn} /></>
+                        ) : (
+                          <>{t(locale, 'clinic.status.published')}, <DateTime locale={locale} value={r.collectedOn} /></>
+                        )}
+                        {r.source && <> · <a href={r.source} rel="noopener nofollow">{t(locale, 'clinic.priceSource')}</a></>}
+                      </td>
                     </tr>
                   );
                 })}

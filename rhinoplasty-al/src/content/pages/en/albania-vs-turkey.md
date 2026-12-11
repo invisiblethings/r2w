@@ -8,7 +8,7 @@ order: 4
 title: "Rhinoplasty in Albania or Turkey: Prices and What to Compare"
 h1: "Rhinoplasty in Albania or Turkey"
 description: "Published rhinoplasty prices in Albania and Turkey with sources and dates, and the factors that matter more than price: surgeon, setting, follow-up."
-quickAnswer: "Published Turkish ranges are not clearly lower than Albanian ones: Acibadem International lists €3,650–5,600 and Bookimed $2,500–4,500, against €2,000–4,500 for Albania. Sources differ in scope, currency and date, so compare the surgeon, the setting and the follow-up plan before you compare price."
+quickAnswer: "Verified Albanian prices start at €1,800, or €2,200 with septoplasty, against €3,650–5,600 at Acibadem International and $2,500–4,500 on Bookimed for Turkey. Sources differ in scope, currency and date, so compare the surgeon, the setting and the follow-up plan before you compare price."
 medical: false
 faq: [{"q": "Is rhinoplasty cheaper in Albania or Turkey?", "a": "Published ranges overlap. Albanian figures we found run from about €2,000 to €4,500; Turkish figures run from about $1,800 to €5,600 depending on source and package. Neither country is clearly cheaper on published numbers."}, {"q": "Why do Turkish prices vary so much between sources?", "a": "One source is a hospital-group patient guide and the other a medical-tourism marketplace. They use different scopes, currencies and dates, and some packages include hotels."}, {"q": "Is Turkey safer than Albania, or the reverse?", "a": "We have no source that compares safety between the two countries, so we do not claim either. Check the licence of the facility and the registration of the surgeon wherever you go."}, {"q": "What matters more than price when choosing between them?", "a": "Who operates, whether it is a hospital with an anaesthetist and overnight care, what follow-up you get after you fly home, and what happens if you need a revision."}] 
 sources: [{"title": "Acibadem International: rhinoplasty cost in Turkey (updated 12 September 2026)", "url": "https://acibademinternational.com/patient-guides/rhinoplasty-cost-in-turkey/"}, {"title": "Bookimed: rhinoplasty cost in Turkey", "url": "https://us-uk.bookimed.com/article/rhinoplasty-cost-turkey/"}, {"title": "Hygeia Hospital Tirana: rhinoplasty in Albania", "url": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/"}, {"title": "American Hospital, Tirana: plastic surgery in Albania", "url": "https://al.spitaliamerikan.com/plastic-surgery-albania/?p=3348"}, {"title": "NHS: Cosmetic surgery abroad", "url": "https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery-abroad/"}]
@@ -36,7 +36,7 @@ Both are commercial pages. Acibadem is a hospital group describing its own marke
 
 ## What is published for Albania?
 
-For Albania, the published and reported figures are mostly in the €2,000–4,500 range for primary rhinoplasty, with revision at €3,800–5,500 on one hospital's site. Italian press reported €1,800–3,500 in 2025. Details and dates are in [prices in 2026](/cost/prices-2026/).
+For Albania, verified prices start at €1,800 for rhinoplasty alone and €2,200 with septoplasty (December 2026); published hospital ranges reach about €4,500 for primary surgery, with revision at €3,800–5,500 on one hospital's site. Italian press reported €1,800–3,500 in 2025. Details and dates are in [prices in 2026](/cost/prices-2026/).
 
 ## How do the two compare?
 
@@ -44,7 +44,7 @@ Compared directly, the ranges overlap, and the lowest Turkish package in the Boo
 
 | | Albania (published, mixed sources) | Turkey (Acibadem, Bookimed) |
 |---|---|---|
-| Primary rhinoplasty | About €2,000–4,500 | €3,650–5,600 (Acibadem); $2,500–4,500 open, $1,800–3,000 closed or tip (Bookimed) |
+| Primary rhinoplasty | From €1,800 (€2,200 with septoplasty), up to about €4,500 | €3,650–5,600 (Acibadem); $2,500–4,500 open, $1,800–3,000 closed or tip (Bookimed) |
 | Septorhinoplasty | €3,200–4,200 (one hospital) | €3,900–7,150 (Acibadem) |
 | Revision | €3,800–5,500 (one hospital) | $3,500–6,000 (Bookimed) |
 

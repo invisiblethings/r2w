@@ -163,7 +163,8 @@
       "max": 2300,
       "addOn": false,
       "source": "https://al.spitaliamerikan.com/plastic-surgery-albania/medical-tourism/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "septorhinoplasty",
@@ -176,7 +177,8 @@
       "max": 2600,
       "addOn": false,
       "source": "https://al.spitaliamerikan.com/plastic-surgery-albania/medical-tourism/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": null,
@@ -189,7 +191,8 @@
       "max": 3500,
       "addOn": false,
       "source": "https://al.spitaliamerikan.com/plastic-surgery-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     }
   ],
   "packages": {

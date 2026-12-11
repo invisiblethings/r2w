@@ -1,7 +1,7 @@
 import type { Locale } from '../site.config';
 
 /**
- * Home page sections. Figures match the guides they link to (prices-2026, albania-vs-*,
+ * Home page sections. Figures match the guides they link to; verified starting prices: €1,800 rhinoplasty only, €2,200 with septoplasty (December 2026) (prices-2026, albania-vs-*,
  * recovery-timeline, flying-after, how-long-to-stay, verify-surgeon); update both together.
  * `key` values are page keys, resolved to each locale's slug.
  */
@@ -64,7 +64,8 @@ const en: HomeCopy = {
   glanceTitle: 'Rhinoplasty in Albania at a glance',
   glanceIntro: 'The figures patients ask about first, each linked to the guide that explains it.',
   facts: [
-    { label: 'Published price', value: '€2,000–4,500', note: 'Primary rhinoplasty, as published by Tirana hospitals', key: 'prices-2026' },
+    { label: 'Rhinoplasty only', value: 'From €1,800', note: 'Verified by Rhinoplasty.al, December 2026', key: 'prices-2026' },
+    { label: 'With septoplasty', value: 'From €2,200', note: 'What most patients have; verified December 2026', key: 'septorhinoplasty' },
     { label: 'Revision', value: '€3,800–5,500', note: 'Published by one Tirana hospital', key: 'revision-rhinoplasty' },
     { label: 'Where', value: 'Tirana', note: 'Every clinic we found offering rhinoplasty is in or near Tirana', key: 'clinics' },
     { label: 'Stay in Albania', value: '7–14 days', note: 'Until the splint is off and your surgeon clears you', key: 'how-long-to-stay' },
@@ -73,20 +74,22 @@ const en: HomeCopy = {
   ],
   costTitle: 'How much does rhinoplasty cost in Albania?',
   costIntro:
-    'Published prices for primary rhinoplasty in Albania mostly fall between €2,000 and €4,500, depending on the technique, whether the septum is corrected and what the quote includes. Hotel nights, flights and a possible revision are usually extra.',
+    'Verified prices for rhinoplasty in Albania start at €1,800, or €2,200 with septoplasty, which most patients choose. Published hospital ranges reach about €4,500 depending on the technique and what the quote includes. Hotel nights, flights and a possible revision are usually extra.',
   countryTitle: 'Albania compared with other countries',
   colCountry: 'Country',
   colProcedure: 'Procedure',
   colPrice: 'Published or reported price',
   colSource: 'Source',
   countryRows: [
-    { label: 'Albania', price: '€2,000–4,500', source: 'Tirana hospitals, own websites', key: 'prices-2026' },
+    { label: 'Albania', price: 'From €1,800', source: 'Verified by Rhinoplasty.al, December 2026', key: 'prices-2026' },
     { label: 'Turkey', price: '€3,650–5,600', source: 'Acibadem International, 2026', key: 'albania-vs-turkey' },
     { label: 'Italy', price: '€3,000–10,000', source: 'Money.it, May 2025', key: 'albania-vs-italy' },
     { label: 'United Kingdom', price: '£4,000–7,000', source: 'NHS', key: 'albania-vs-uk' },
   ],
   procedureTitle: 'Price by procedure in Tirana',
   procedureRows: [
+    { label: 'Rhinoplasty only', price: 'From €1,800', source: 'Verified by Rhinoplasty.al', key: 'prices-2026' },
+    { label: 'Rhinoplasty + septoplasty', price: 'From €2,200', source: 'Verified by Rhinoplasty.al', key: 'septorhinoplasty' },
     { label: 'Primary rhinoplasty', price: '€2,000–3,800', source: 'Hygeia Hospital Tirana', key: 'procedures' },
     { label: 'Septorhinoplasty', price: '€3,200–4,200', source: 'Hygeia Hospital Tirana', key: 'septorhinoplasty' },
     { label: 'Tip rhinoplasty', price: '€2,500–3,200', source: 'Hygeia Hospital Tirana', key: 'tip-rhinoplasty' },
@@ -95,7 +98,7 @@ const en: HomeCopy = {
     { label: 'Ultrasonic (piezo) add-on', price: '+€400–800', source: 'Hygeia Hospital Tirana', key: 'ultrasonic-rhinoplasty' },
     { label: 'Rhinoplasty with hospital stay', price: '€2,500–3,500', source: 'American Hospital Tirana', key: 'whats-included' },
   ],
-  costNote: 'Prices as published by each source, not our own survey. Scope differs, so compare itemised quotes.',
+  costNote: 'Starting prices verified by Rhinoplasty.al in December 2026. Clinic ranges as published by each clinic. Scope differs, so compare itemised quotes.',
   costLinks: ['whats-included', 'hidden-costs', 'albania-vs-turkey', 'albania-vs-italy', 'albania-vs-uk'],
   clinicsTitle: 'Rhinoplasty clinics in Albania',
   clinicsIntro:
@@ -135,7 +138,8 @@ const it: HomeCopy = {
   glanceTitle: 'La rinoplastica in Albania in sintesi',
   glanceIntro: 'I dati che i pazienti chiedono per primi, ciascuno collegato alla guida che lo spiega.',
   facts: [
-    { label: 'Prezzo pubblicato', value: '€2.000–4.500', note: 'Rinoplastica primaria, come pubblicato dagli ospedali di Tirana', key: 'prices-2026' },
+    { label: 'Solo rinoplastica', value: 'Da €1.800', note: 'Verificato da Rhinoplasty.al, dicembre 2026', key: 'prices-2026' },
+    { label: 'Con settoplastica', value: 'Da €2.200', note: 'La scelta della maggior parte dei pazienti; verificato a dicembre 2026', key: 'septorhinoplasty' },
     { label: 'Rinoplastica secondaria', value: '€3.800–5.500', note: 'Pubblicato da un ospedale di Tirana', key: 'revision-rhinoplasty' },
     { label: 'Dove', value: 'Tirana', note: 'Tutte le cliniche che offrono la rinoplastica che abbiamo trovato sono a Tirana o nei dintorni', key: 'clinics' },
     { label: 'Permanenza in Albania', value: '7–14 giorni', note: 'Fino alla rimozione dello splint e al via libera del chirurgo', key: 'how-long-to-stay' },
@@ -144,20 +148,22 @@ const it: HomeCopy = {
   ],
   costTitle: 'Quanto costa la rinoplastica in Albania?',
   costIntro:
-    'I prezzi pubblicati per la rinoplastica primaria in Albania sono per lo più tra €2.000 e €4.500, a seconda della tecnica, della correzione del setto e di cosa include il preventivo. Hotel, voli ed eventuale revisione di solito sono a parte.',
+    'I prezzi verificati della rinoplastica in Albania partono da €1.800, o da €2.200 con la settoplastica, la scelta della maggior parte dei pazienti. Le fasce pubblicate dagli ospedali arrivano a circa €4.500, a seconda della tecnica e di cosa include il preventivo. Hotel, voli ed eventuale revisione di solito sono a parte.',
   countryTitle: 'Albania e altri Paesi a confronto',
   colCountry: 'Paese',
   colProcedure: 'Intervento',
   colPrice: 'Prezzo pubblicato o riportato',
   colSource: 'Fonte',
   countryRows: [
-    { label: 'Albania', price: '€2.000–4.500', source: 'Ospedali di Tirana, siti ufficiali', key: 'prices-2026' },
+    { label: 'Albania', price: 'Da €1.800', source: 'Verificato da Rhinoplasty.al, dicembre 2026', key: 'prices-2026' },
     { label: 'Turchia', price: '€3.650–5.600', source: 'Acibadem International, 2026', key: 'albania-vs-turkey' },
     { label: 'Italia', price: '€3.000–10.000', source: 'Money.it, maggio 2025', key: 'albania-vs-italy' },
     { label: 'Regno Unito', price: '£4.000–7.000', source: 'NHS', key: 'albania-vs-uk' },
   ],
   procedureTitle: 'Prezzo per intervento a Tirana',
   procedureRows: [
+    { label: 'Solo rinoplastica', price: 'Da €1.800', source: 'Verificato da Rhinoplasty.al', key: 'prices-2026' },
+    { label: 'Rinoplastica + settoplastica', price: 'Da €2.200', source: 'Verificato da Rhinoplasty.al', key: 'septorhinoplasty' },
     { label: 'Rinoplastica primaria', price: '€2.000–3.800', source: 'Hygeia Hospital Tirana', key: 'procedures' },
     { label: 'Settorinoplastica', price: '€3.200–4.200', source: 'Hygeia Hospital Tirana', key: 'septorhinoplasty' },
     { label: 'Rinoplastica della punta', price: '€2.500–3.200', source: 'Hygeia Hospital Tirana', key: 'tip-rhinoplasty' },
@@ -166,7 +172,7 @@ const it: HomeCopy = {
     { label: 'Supplemento ultrasonico (piezo)', price: '+€400–800', source: 'Hygeia Hospital Tirana', key: 'ultrasonic-rhinoplasty' },
     { label: 'Rinoplastica con ricovero', price: '€2.500–3.500', source: 'American Hospital Tirana', key: 'whats-included' },
   ],
-  costNote: 'Prezzi come pubblicati da ciascuna fonte, non una nostra indagine. Le voci incluse variano: confronta preventivi dettagliati.',
+  costNote: 'Prezzi di partenza verificati da Rhinoplasty.al a dicembre 2026. Fasce come pubblicate da ciascuna clinica. Le voci incluse variano: confronta preventivi dettagliati.',
   costLinks: ['whats-included', 'hidden-costs', 'albania-vs-italy', 'albania-vs-turkey', 'albania-vs-uk'],
   clinicsTitle: 'Cliniche di rinoplastica in Albania',
   clinicsIntro:
@@ -206,7 +212,8 @@ const sq: HomeCopy = {
   glanceTitle: 'Rinoplastika në Shqipëri shkurt',
   glanceIntro: 'Shifrat që pacientët pyesin të parat, secila e lidhur me udhëzuesin që e shpjegon.',
   facts: [
-    { label: 'Çmimi i publikuar', value: '€2.000–4.500', note: 'Rinoplastika parësore, siç e publikojnë spitalet në Tiranë', key: 'prices-2026' },
+    { label: 'Vetëm rinoplastikë', value: 'Nga €1.800', note: 'Verifikuar nga Rhinoplasty.al, dhjetor 2026', key: 'prices-2026' },
+    { label: 'Me septoplastikë', value: 'Nga €2.200', note: 'Zgjedhja e shumicës së pacientëve; verifikuar dhjetor 2026', key: 'septorhinoplasty' },
     { label: 'Rinoplastika rishikuese', value: '€3.800–5.500', note: 'Publikuar nga një spital në Tiranë', key: 'revision-rhinoplasty' },
     { label: 'Ku', value: 'Tiranë', note: 'Të gjitha klinikat që gjetëm që ofrojnë rinoplastikë janë në Tiranë ose afër saj', key: 'clinics' },
     { label: 'Qëndrimi', value: '7–14 ditë', note: 'Derisa të hiqet splinti dhe kirurgu t’ju lejojë', key: 'how-long-to-stay' },
@@ -215,20 +222,22 @@ const sq: HomeCopy = {
   ],
   costTitle: 'Sa kushton rinoplastika në Shqipëri?',
   costIntro:
-    'Çmimet e publikuara për rinoplastikën parësore në Shqipëri janë kryesisht €2.000–4.500, sipas teknikës, korrigjimit të septumit dhe asaj që përfshin oferta. Hoteli, fluturimet dhe një rishikim i mundshëm zakonisht paguhen veç.',
+    'Çmimet e verifikuara për rinoplastikën në Shqipëri nisin nga €1.800, ose nga €2.200 me septoplastikë, që e zgjedh shumica e pacientëve. Gamat e publikuara nga spitalet arrijnë rreth €4.500, sipas teknikës dhe asaj që përfshin oferta. Hoteli, fluturimet dhe një rishikim i mundshëm zakonisht paguhen veç.',
   countryTitle: 'Shqipëria krahasuar me vende të tjera',
   colCountry: 'Vendi',
   colProcedure: 'Procedura',
   colPrice: 'Çmimi i publikuar ose i raportuar',
   colSource: 'Burimi',
   countryRows: [
-    { label: 'Shqipëri', price: '€2.000–4.500', source: 'Spitalet në Tiranë, faqet zyrtare', key: 'prices-2026' },
+    { label: 'Shqipëri', price: 'Nga €1.800', source: 'Verifikuar nga Rhinoplasty.al, dhjetor 2026', key: 'prices-2026' },
     { label: 'Turqi', price: '€3.650–5.600', source: 'Acibadem International, 2026', key: 'albania-vs-turkey' },
     { label: 'Itali', price: '€3.000–10.000', source: 'Money.it, maj 2025', key: 'albania-vs-italy' },
     { label: 'Mbretëria e Bashkuar', price: '£4.000–7.000', source: 'NHS', key: 'albania-vs-uk' },
   ],
   procedureTitle: 'Çmimi sipas procedurës në Tiranë',
   procedureRows: [
+    { label: 'Vetëm rinoplastikë', price: 'Nga €1.800', source: 'Verifikuar nga Rhinoplasty.al', key: 'prices-2026' },
+    { label: 'Rinoplastikë + septoplastikë', price: 'Nga €2.200', source: 'Verifikuar nga Rhinoplasty.al', key: 'septorhinoplasty' },
     { label: 'Rinoplastika parësore', price: '€2.000–3.800', source: 'Hygeia Hospital Tirana', key: 'procedures' },
     { label: 'Septorinoplastika', price: '€3.200–4.200', source: 'Hygeia Hospital Tirana', key: 'septorhinoplasty' },
     { label: 'Rinoplastika e majës', price: '€2.500–3.200', source: 'Hygeia Hospital Tirana', key: 'tip-rhinoplasty' },
@@ -237,7 +246,7 @@ const sq: HomeCopy = {
     { label: 'Shtesa me ultratinguj (piezo)', price: '+€400–800', source: 'Hygeia Hospital Tirana', key: 'ultrasonic-rhinoplasty' },
     { label: 'Rinoplastika me qëndrim në spital', price: '€2.500–3.500', source: 'Spitali Amerikan, Tiranë', key: 'whats-included' },
   ],
-  costNote: 'Çmimet siç i publikon secili burim, jo anketa jonë. Përmbajtja ndryshon, ndaj krahasoni oferta të detajuara.',
+  costNote: 'Çmimet fillestare u verifikuan nga Rhinoplasty.al në dhjetor 2026. Gamat siç i publikon secila klinikë. Përmbajtja ndryshon, ndaj krahasoni oferta të detajuara.',
   costLinks: ['whats-included', 'hidden-costs', 'albania-vs-italy', 'albania-vs-turkey', 'albania-vs-uk'],
   clinicsTitle: 'Klinikat për rinoplastikë në Shqipëri',
   clinicsIntro:

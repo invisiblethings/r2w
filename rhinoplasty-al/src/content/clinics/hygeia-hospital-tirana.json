@@ -157,7 +157,8 @@
       "max": 3800,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "septorhinoplasty",
@@ -170,7 +171,8 @@
       "max": 4200,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "revision-rhinoplasty",
@@ -183,7 +185,8 @@
       "max": 5500,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "ultrasonic-rhinoplasty",
@@ -196,7 +199,8 @@
       "max": 800,
       "addOn": true,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "tip-rhinoplasty",
@@ -209,7 +213,8 @@
       "max": 3200,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "alar-base-reduction",
@@ -222,7 +227,8 @@
       "max": 1200,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "tip-rhinoplasty",
@@ -235,7 +241,8 @@
       "max": 2600,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/nose-tip-rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "tip-rhinoplasty",
@@ -248,7 +255,8 @@
       "max": 3200,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/nose-tip-rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     },
     {
       "procedure": "tip-rhinoplasty",
@@ -261,7 +269,8 @@
       "max": 4500,
       "addOn": false,
       "source": "https://hygeia.al/plastic-surgery/facial-surgery/nose-tip-rhinoplasty-albania/",
-      "collectedOn": "2026-11-03"
+      "collectedOn": "2026-11-03",
+      "verifiedOn": "2026-12-11"
     }
   ],
   "packages": {

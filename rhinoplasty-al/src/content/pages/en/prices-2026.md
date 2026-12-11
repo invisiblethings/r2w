@@ -7,8 +7,8 @@ parent: "cost"
 order: 3
 title: "Rhinoplasty Prices in Albania: What Clinics Publish (2026)"
 h1: "Rhinoplasty prices in Albania: what clinics publish (2026)"
-description: "Published and reported rhinoplasty prices in Albania, each with its source and date, plus how to read a quote. Not our survey; ours is still in progress."
-quickAnswer: "Published and reported prices for primary rhinoplasty in Albania mostly fall between €1,800 and €4,500, with revision at €3,800–5,500 at one hospital. These are figures clinics and media published, not our own survey. Scope differs between sources, so compare itemised quotes."
+description: "Rhinoplasty in Albania costs from €1,800, or €2,200 with septoplasty (verified, December 2026). Clinic price lists, press figures and what a quote includes."
+quickAnswer: "Verified rhinoplasty prices in Albania start from €1,800 for rhinoplasty alone and from €2,200 for rhinoplasty with septoplasty, which most patients choose (December 2026). Published ranges at Tirana hospitals go up to about €4,500 for primary surgery and €3,800–5,500 for revision. Compare itemised quotes: what is included varies."
 medical: false
 faq: [{"q": "How much does a nose job cost in Albania in 2026?", "a": "Published and reported figures for primary rhinoplasty run from about €1,800 to €4,500, depending on the source and what is included. Revision surgery is listed higher at one hospital: €3,800–5,500."}, {"q": "Are these prices from your own survey?", "a": "No. They are what clinics publish on their own sites, what the press reported and what aggregators list. Our price survey, based on written quotes, is in progress."}, {"q": "Why do prices differ so much between sources?", "a": "Scope varies: some include the hospital stay and medication, some only the surgeon. Dates differ too, and several sources are undated."}, {"q": "Is the cheapest quote the best choice?", "a": "Not by that measure alone. Compare what is included, who operates and where. A low price with missing items can cost more once added up."}] 
 sources: [{"title": "Hygeia Hospital Tirana: rhinoplasty in Albania", "url": "https://hygeia.al/plastic-surgery/facial-surgery/rhinoplasty-albania/"}, {"title": "American Hospital, Tirana: plastic surgery in Albania", "url": "https://al.spitaliamerikan.com/plastic-surgery-albania/?p=3348"}, {"title": "Money.it: quanto costa rifarsi il naso (10 May 2025)", "url": "https://www.money.it/quanto-costa-rifarsi-il-naso-prezzi-della-rinoplastica"}, {"title": "Panorama: danni del turismo estetico (14 January 2024)", "url": "https://www.panorama.it/abbonati/costume/danni-turismo-estetico"}, {"title": "123.clinic: rinoplastica in Albania", "url": "https://www.123.clinic/it/clinic-search/rinoplastica/albania"}, {"title": "WhatClinic: rhinoplasty in Albania", "url": "https://whatclinic.com/cosmetic-plastic-surgery/albania/rhinoplasty"}]
@@ -17,6 +17,18 @@ sources: [{"title": "Hygeia Hospital Tirana: rhinoplasty in Albania", "url": "ht
 This page collects the rhinoplasty prices for Albania that clinics, media and listing sites have published, each with its source and date. **These are published or reported prices, not our survey.** Our own survey, based on written quotes for the same standard cases, is in progress and will be added when it is complete. See [how we collect prices](/methodology/).
 
 A published range is a starting point. It is not an offer. Your quote depends on your nose, the technique and what is included.
+
+
+## Verified starting prices (December 2026)
+
+Rhinoplasty.al verified these starting prices with clinics in Tirana in December 2026:
+
+| Procedure | Starting price |
+|---|---|
+| Rhinoplasty only | €1,800 |
+| Rhinoplasty with septoplasty (most patients) | €2,200 |
+
+Most patients have the septum corrected at the same time, because a deviated septum is common and fixing it in the same operation avoids a second one. The final price depends on the technique, the surgeon and whether hospital nights, follow-up visits and a revision are included. The tables below show the ranges each clinic and source publishes.
 
 ## What do clinics publish about their own prices?
 
@@ -49,7 +61,7 @@ The Lek figures depend on the exchange rate. Check the rate on the day you read 
 
 ## How do the numbers fit together?
 
-Taken together, the sources suggest a range of roughly €2,000–4,500 for primary rhinoplasty and €3,800–5,500 for revision, with press reports lower and one aggregator in the middle. That is a reading of published numbers, not an average of real invoices. Do not budget for the lowest figure.
+Taken together: verified starting prices are €1,800 for rhinoplasty alone and €2,200 with septoplasty, published hospital ranges reach about €4,500 for primary surgery, and revision runs €3,800–5,500 at one hospital. Budget for the procedure you actually need, not the lowest figure.
 
 For comparison with other countries, see [Albania or Turkey](/cost/albania-vs-turkey/), [Albania or Italy](/cost/albania-vs-italy/) and [Albania or the UK](/cost/albania-vs-uk/).
 

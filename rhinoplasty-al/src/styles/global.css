@@ -1826,3 +1826,16 @@ meter {
     order: -1;
   }
 }
+
+.verified-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-hover);
+  font-weight: 700;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}

@@ -135,6 +135,8 @@ const clinics = defineCollection({
           /** Omitted when Rhinoplasty.al verified the price directly with the clinic. */
           source: z.string().url().optional(),
           collectedOn: z.coerce.date(),
+          /** Date Rhinoplasty.al confirmed this price with the clinic. */
+          verifiedOn: z.coerce.date().optional(),
         }),
       )
       .default([]),
