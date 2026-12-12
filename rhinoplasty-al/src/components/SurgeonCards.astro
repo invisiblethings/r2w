@@ -1,4 +1,5 @@
 ---
+import { surgeonAlt } from '../lib/alt';
 import Icon from './Icon.astro';
 import { t } from '../i18n/ui';
 import { clinicSlug, find, pathOf, surgeonSlug, type Clinic, type Page, type Surgeon } from '../lib/pages';
@@ -27,7 +28,7 @@ const clinicsIndex = find(pages, 'clinics', locale);
           return (
             <li class="card surgeon-card">
               {s.data.image ? (
-                <img class="surgeon-photo" src={s.data.image.src} alt={s.data.image.alt} width="96" height="96" loading="lazy" decoding="async" />
+                <img class="surgeon-photo" src={s.data.image.src} alt={surgeonAlt(s, locale, clinic)} width="96" height="96" loading="lazy" decoding="async" />
               ) : (
                 <span class="card-icon"><Icon name="user-check" /></span>
               )}

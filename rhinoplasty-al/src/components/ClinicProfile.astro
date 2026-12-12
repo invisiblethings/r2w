@@ -1,4 +1,5 @@
 ---
+import { clinicAlt, surgeonAlt } from '../lib/alt';
 import DateTime from './DateTime.astro';
 import Faq from './Faq.astro';
 import Icon from './Icon.astro';
@@ -137,7 +138,7 @@ const auditItems: { key: UiKey; done: boolean }[] = [
               const href = prof && surgeonsIndex ? pathOf(surgeonSlug(surgeonsIndex, prof)) : undefined;
               return (
                 <li>
-                  {prof?.data.image ? <img class="surgeon-photo" src={prof.data.image.src} alt="" width="72" height="72" loading="lazy" decoding="async" /> : <span class="card-icon"><Icon name="user-check" /></span>}
+                  {prof?.data.image ? <img class="surgeon-photo" src={prof.data.image.src} alt={surgeonAlt(prof, locale, clinic)} width="72" height="72" loading="lazy" decoding="async" /> : <span class="card-icon"><Icon name="user-check" /></span>}
                   <div>
                     <strong>{href ? <a href={href}>{s.name}</a> : s.name}</strong>
                     <span class="muted small">{(prof ? (prof.data.specialty[locale] ?? prof.data.specialty.en) : s.specialty)}{s.credentials && <>. {s.credentials}</>}</span>
@@ -258,7 +259,7 @@ const auditItems: { key: UiKey; done: boolean }[] = [
     <div class="aside-card">
       {d.image && (
         <figure class="clinic-image">
-          <img src={d.image.src} alt={d.image.alt} loading="lazy" decoding="async" />
+          <img src={d.image.src} alt={clinicAlt(clinic, locale)} loading="lazy" decoding="async" />
           <figcaption>{t(locale, 'image.credit').replace('{source}', d.image.credit)}</figcaption>
         </figure>
       )}
